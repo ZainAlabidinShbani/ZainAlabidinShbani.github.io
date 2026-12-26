@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<defs>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#1b2b51"/></pattern>
+<radialGradient id="heat"><stop stop-color="#fff"/><stop offset=".22" stop-color="#ffa85b"/><stop offset=".55" stop-color="#944aff" stop-opacity=".7"/><stop offset="1" stop-color="#3b5bff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="640" height="360" fill="#060f27"/><rect width="640" height="360" fill="url(#grid)"/>
+<g fill="none" stroke="#6de6fc" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M75 180 Q320 -50 565 180 Q320 410 75 180Z"/>
+<circle cx="320" cy="180" r="105" fill="none"/>
+<circle cx="320" cy="180" r="56" fill="#122c58"/>
+<circle cx="320" cy="180" r="21" fill="#61edff"/>
+<circle stroke="none" cx="75" cy="180" r="62" fill="url(#heat)"/>
+<circle cx="75" cy="180" r="8" fill="white"/>
+<circle stroke="none" cx="565" cy="180" r="62" fill="url(#heat)"/>
+<circle cx="565" cy="180" r="8" fill="white"/>
+<circle stroke="none" cx="320" cy="65" r="62" fill="url(#heat)"/>
+<circle cx="320" cy="65" r="8" fill="white"/>
+<circle stroke="none" cx="320" cy="295" r="62" fill="url(#heat)"/>
+<circle cx="320" cy="295" r="8" fill="white"/>
+<circle stroke="none" cx="425" cy="180" r="62" fill="url(#heat)"/>
+<circle cx="425" cy="180" r="8" fill="white"/>
+<circle stroke="none" cx="215" cy="180" r="62" fill="url(#heat)"/>
+<circle cx="215" cy="180" r="8" fill="white"/>
+</g></svg>

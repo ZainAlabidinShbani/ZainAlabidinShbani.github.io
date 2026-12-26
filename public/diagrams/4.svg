@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+<defs>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#1b2b51"/></pattern>
+<radialGradient id="heat"><stop stop-color="#fff"/><stop offset=".22" stop-color="#ffa85b"/><stop offset=".55" stop-color="#944aff" stop-opacity=".7"/><stop offset="1" stop-color="#3b5bff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="640" height="360" fill="#060f27"/><rect width="640" height="360" fill="url(#grid)"/>
+<g fill="none" stroke="#6de6fc" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M24 100H204V260H24ZM24 224L90 141L146 212L172 182L204 224M204 180H270M359 180H420M465 180H589"/>
+<circle cx="155" cy="135" r="18" fill="#8b7cf6"/>
+<rect x="250" y="95" width="46" height="170" rx="7" fill="#172957"/>
+<rect x="271" y="110" width="46" height="140" rx="7" fill="#172957"/>
+<rect x="292" y="125" width="46" height="110" rx="7" fill="#172957"/>
+<rect x="313" y="140" width="46" height="80" rx="7" fill="#172957"/>
+<circle cx="425" cy="180" r="30" fill="#344399"/>
+<path d="M403 246h44"/>
+<circle cx="497" cy="180" r="30" fill="#344399"/>
+<path d="M475 246h44"/>
+<circle cx="569" cy="180" r="30" fill="#344399"/>
+<path d="M547 246h44"/>
+</g></svg>
